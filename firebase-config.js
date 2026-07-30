@@ -26,27 +26,4 @@ document.addEventListener('DOMContentLoaded', () => {
             ease: "power4.out"
         });
     });
-
-    // DATE MISE À JOUR : 15 AOÛT 2026
-    const weddingDate = new Date("Aug 15, 2026 19:00:00").getTime();
-
-    const updateCountdown = () => {
-        const now = new Date().getTime();
-        const diff = weddingDate - now;
-
-        if (diff > 0) {
-            const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-            const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-
-            document.getElementById("days").innerText = d.toString().padStart(2, '0');
-            document.getElementById("hours").innerText = h.toString().padStart(2, '0');
-            document.getElementById("mins").innerText = m.toString().padStart(2, '0');
-        } else {
-            document.querySelector(".countdown-container").innerHTML = "C'est le grand jour !";
-        }
-    };
-
-    setInterval(updateCountdown, 1000); // Mise à jour chaque seconde pour plus de précision
-    updateCountdown();
 });
