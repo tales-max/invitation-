@@ -58,12 +58,12 @@ body {
     transform: scale(0.9);
 }
 
-.wax-seal span {
+/*.wax-seal span {
     font-family: 'Pinyon Script', cursive;
     font-size: 3rem;
     color: var(--white);
 }
-
+*/
 .instruction {
     margin-top: 25px;
     font-family: 'Cinzel', serif;
@@ -71,6 +71,12 @@ body {
     font-size: 0.75rem;
     color: var(--gold);
     animation: breathe 2s infinite ease-in-out;
+}
+.instruction-ar {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    display: inline-block;
+    margin-top: 6px;
 }
 
 /* --- CONTENU PRINCIPAL --- */
@@ -80,14 +86,13 @@ main {
 }
 
 section {
-    min-height: 100vh;
+    min-height: auto;
     padding: 40px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
-
 .castle-img {
     width: 100%;
     max-width: 450px;
@@ -189,5 +194,175 @@ h2 {
 .opp{
     color: #ff000d;
 }
+/* --- Bandeau Bismillah --- */
+/* --- Bloc du haut : Bismillah + bouton + détails --- */
+.intro-card {
+    width: 100%;
+    padding: 25px 15px;
+    background: linear-gradient(to bottom, #ffe4ee, #fff6f9);
+    border-bottom: 1px solid #e8b8cc;
+    text-align: center;
+}
+.bismillah-text {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: #8a3b57;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
 
+/* --- Bouton qui bouge --- */
+.rsvp-btn {
+    padding: 14px 40px;
+    background: var(--gold);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    animation: bounce-btn 1.8s infinite ease-in-out;
+}
+@keyframes bounce-btn {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* --- Panneau détails (2e photo) --- */
+.rsvp-panel {
+    max-height: 0;
+    overflow: hidden;
+    width: 90%;
+    max-width: 380px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #e8b8cc;
+    border-radius: 12px;
+    transition: max-height 0.6s ease, padding 0.6s ease;
+    padding: 0 20px;
+    text-align: right;
+    direction: rtl;
+}
+.rsvp-panel.open {
+    max-height: 500px;
+    margin-top: 20px;
+    padding: 20px;
+}
+.rsvp-line { margin-bottom: 12px; font-size: 0.95rem; }
+.rsvp-label { font-weight: bold; color: var(--gold); margin-inline-end: 6px; }
+.rsvp-fields { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; }
+.rsvp-field { display: flex; justify-content: space-between; border-bottom: 1px dashed #ccc; padding-bottom: 6px; }
+.rsvp-note { font-size: 0.8rem; color: #ff000d; border: 1px solid #ff000d; padding: 10px; border-radius: 8px; margin-top: 10px; }
+.bismillah-band p {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: #8a3b57;
+    letter-spacing: 1px;
+}
+
+/* --- Bouton qui bouge --- */
+.rsvp-btn {
+    margin-top: 25px;
+    padding: 16px 45px;
+    background: var(--gold);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    animation: bounce-btn 1.8s infinite ease-in-out;
+}
+@keyframes bounce-btn {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* --- Panneau détails (2e photo) --- */
+.rsvp-panel {
+    max-height: 0;
+    overflow: hidden;
+    width: 90%;
+    max-width: 380px;
+    margin-top: 20px;
+    background: #fff;
+    border: 1px solid #e8b8cc;
+    border-radius: 12px;
+    transition: max-height 0.6s ease, padding 0.6s ease;
+    padding: 0 20px;
+    text-align: right;
+    direction: rtl;
+}
+.rsvp-panel.open {
+    max-height: 500px;
+    padding: 20px;
+}
+.rsvp-line { margin-bottom: 12px; font-size: 0.95rem; }
+.rsvp-label { font-weight: bold; color: var(--gold); margin-inline-end: 6px; }
+.rsvp-fields { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; }
+.rsvp-field { display: flex; justify-content: space-between; border-bottom: 1px dashed #ccc; padding-bottom: 6px; }
+.rsvp-note { font-size: 0.8rem; color: #ff000d; border: 1px solid #ff000d; padding: 10px; border-radius: 8px; margin-top: 10px; }
 /* On ajuste le H1 pour qu'il ne soit pas trop collé à la photo */
+.intro-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 0.95rem;
+    color: var(--text);
+    line-height: 1.8;
+    max-width: 320px;
+    margin: 0 auto;
+    direction: rtl;
+}
+.wax-seal {
+    width: 140px;
+    height: 140px;
+    background: transparent;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 2;
+    transition: transform 0.3s ease;
+}
+.wax-seal:active {
+    transform: scale(0.9);
+}
+.ring-icon {
+    width: 100px;
+    height: 100px;
+    filter: drop-shadow(0 10px 20px rgba(255,100,110,0.4));
+    animation: ring-pulse 2.5s infinite ease-in-out;
+}
+.ring-icon {
+    width: 100px;
+    height: 100px;
+    filter: drop-shadow(0 10px 20px rgba(255,100,110,0.4));
+}
+
+.ring-band {
+    transform-origin: 50px 58px;
+    animation: ring-pulse 2.5s infinite ease-in-out;
+}
+
+@keyframes ring-pulse {
+    0%, 100% { 
+        r: 28; 
+        stroke-width: 12;
+    }
+    50% { 
+        r: 30; 
+        stroke-width: 14;
+    }
+}
+#hero {
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+.rsvp-panel.open {
+    max-height: 500px;
+    margin-top: 10px;
+    padding: 20px;
+}
