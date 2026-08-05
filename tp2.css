@@ -10,11 +10,25 @@
     box-sizing: border-box; 
 }
 body {
-    background-color: var(--cream);
-    font-family: 'Montserrat', sans-serif;
-    color: var(--text);
-    overflow-x: hidden;
-    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url('image3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#main,
+#hero {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('image3.jpg');   /* <-- نفس اسم الصورة هنا */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 /* --- ÉCRAN DU SCEAU --- */
 #gate {
@@ -60,9 +74,12 @@ body {
     margin-top: 25px;
     font-family: 'Cinzel', serif;
     letter-spacing: 3px;
-    font-size: 0.75rem;
-    color: var(--gold);
+    font-size: 20px;
+    color: white;
     animation: breathe 2s infinite ease-in-out;
+    text-align: center;
+    direction: rtl;
+    width: 100%;
 }
 /* --- CONTENU PRINCIPAL --- */
 main {
@@ -107,22 +124,27 @@ h2 {
     display: flex;
     gap: 10px;
     margin: 40px 0;
+   
 }
 .time-box {
-    border: 0.5px solid var(--gold);
+    border: 1px solid #ffffff;
     padding: 10px;
     min-width: 80px;
     font-size: 0.7rem;
     font-family: 'Cinzel', serif;
+    color: #ffffff; 
+   
 }
 .time-box span {
     display: block;
     font-size: 1.6rem;
     margin-bottom: 5px;
+    color: #ffffff; 
 }
 .colors {
     display: flex;
     gap: 15px;
+   
 }
 .dot {
     width: 35px;
@@ -150,6 +172,8 @@ h2 {
 .reveal { 
     opacity: 0; 
     transform: translateY(40px); 
+    color: #ccc;
+    
 }
 .photo-wrapper {
     width: 90%;
@@ -168,24 +192,28 @@ h2 {
 }
 /* --- Bloc du haut : Bismillah + intro --- */
 .intro-card {
-    width: 100%;
-    padding: 25px 15px;
-    background: linear-gradient(to bottom, #ffe4ee, #fff6f9);
+    width: 110%;
+   
+    padding: 30px 25px;
+    /* background-image: url('image3.jpg');
+     background-repeat: no-repeat;
+  
+    background-size: 100% 85%; /* Force l'affichage intégral */
     border-bottom: 1px solid #e8b8cc;
     text-align: center;
 }
 .bismillah-text {
     font-family: 'Cinzel', serif;
-    font-size: 1.3rem;
-    color: #8a3b57;
+    font-size: 30px;
+    color: #f6ebef;
     letter-spacing: 1px;
     margin-bottom: 18px;
 }
 .intro-text {
     font-family: 'Montserrat', sans-serif;
     font-weight: 400;
-    font-size: 0.95rem;
-    color: var(--text);
+    font-size: 20px;
+    color: rgb(242, 242, 240);
     line-height: 1.8;
     max-width: 320px;
     margin: 0 auto;
@@ -212,8 +240,8 @@ h2 {
     margin-top: 20px;
     padding: 20px;
 }
-.rsvp-line { margin-bottom: 12px; font-size: 0.95rem; }
+.rsvp-line { margin-bottom: 12px; font-size: 20px; }
 .rsvp-label { font-weight: bold; color: var(--gold); margin-inline-end: 6px; }
 .rsvp-fields { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; }
 .rsvp-field { display: flex; justify-content: space-between; border-bottom: 1px dashed #ccc; padding-bottom: 6px; }
-.rsvp-note { font-size: 0.8rem; color: #ff000d; border: 1px solid #ff000d; padding: 10px; border-radius: 8px; margin-top: 10px; }
+.rsvp-note { font-size: 25px; color: #ff000d; border: 1px solid #ff000d; padding: 10px; border-radius: 8px; margin-top: 10px; }
