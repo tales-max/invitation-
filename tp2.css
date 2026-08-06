@@ -244,4 +244,4 @@ h2 {
 .rsvp-label { font-weight: bold; color: var(--gold); margin-inline-end: 6px; }
 .rsvp-fields { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; }
 .rsvp-field { display: flex; justify-content: space-between; border-bottom: 1px dashed #ccc; padding-bottom: 6px; }
-.rsvp-note { font-size: 25px; color: #ff000d; border: 1px solid #ff000d; padding: 10px; border-radius: 8px; margin-top: 10px; }
+.rsvp-note { font-size: 20px; color: #ff000d; border: 1px solid #ff000d; padding: 10px; border-radius: 8px; margin-top: 10px;text-align: center; }
